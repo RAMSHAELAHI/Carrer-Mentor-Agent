@@ -1,0 +1,33 @@
+{
+  "name": "career-mentor-agent",
+  "version": "1.0.0",
+  "description": "Career Mentor Agent",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sheikhsamra/Career-Mentor-Agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sheikhsamra/Career-Mentor-Agent/issues"
+  },
+  "homepage": "https://github.com/sheikhsamra/Career-Mentor-Agent#readme",
+  "dependencies": {
+    "next": "^15.5.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.3.1",
+    "@types/react": "19.1.12",
+    "typescript": "5.9.2"
+  }
+}
